@@ -1,0 +1,14 @@
+server:
+  port: 8080 # porta HTTP da aplicação
+
+spring:
+  jackson:
+    serialization:
+      WRITE_BIGDECIMAL_AS_PLAIN: true # força BigDecimal a sair como número plain (ex: 1999.90 em vez de notação científica)
+
+springdoc:
+  api-docs:
+    path: /api-docs   # endpoint JSON da especificação OpenAPI
+  swagger-ui:
+    path: /docs       # endpoint para acessar a UI do Swagger
+  writer-with-default-pretty-printer: true # deixa o JSON do OpenAPI formatado (legível)

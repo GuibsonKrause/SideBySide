@@ -1,0 +1,79 @@
+[
+  {
+    "id": "1",
+    "name": "Smartphone X100",
+    "imageUrl": "https://example.com/img/x100.png",
+    "description": "6.5\" AMOLED, 128GB, 5G",
+    "price": 1999.90,
+    "rating": 4.6,
+    "specifications": {
+      "Display": "6.5 AMOLED",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Battery": "5000mAh",
+      "Weight": "185g"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Smartphone Z Pro",
+    "imageUrl": "https://example.com/img/zpro.png",
+    "description": "6.1\" OLED, 256GB, 5G",
+    "price": 2499.00,
+    "rating": 4.8,
+    "specifications": {
+      "Display": "6.1 OLED",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Battery": "4200mAh",
+      "Weight": "178g",
+      "IP Rating": "IP68"
+    }
+  },
+  {
+    "id": "3",
+    "name": "Notebook Ultra 15",
+    "imageUrl": "https://example.com/img/notebook15.png",
+    "description": "15.6\" Full HD, Intel i7, 16GB RAM, 512GB SSD",
+    "price": 4899.00,
+    "rating": 4.5,
+    "specifications": {
+      "Display": "15.6 Full HD",
+      "Processor": "Intel Core i7 12ª Geração",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Battery": "8h",
+      "Weight": "1.8kg"
+    }
+  },
+  {
+    "id": "4",
+    "name": "Smartwatch FitX",
+    "imageUrl": "https://example.com/img/smartwatchfitx.png",
+    "description": "Tela AMOLED 1.4\", GPS, Monitor cardíaco",
+    "price": 899.90,
+    "rating": 4.3,
+    "specifications": {
+      "Display": "1.4 AMOLED",
+      "Battery": "7 dias",
+      "Waterproof": "5 ATM",
+      "Weight": "45g",
+      "Connectivity": "Bluetooth 5.2"
+    }
+  },
+  {
+    "id": "5",
+    "name": "Headphone Max Sound",
+    "imageUrl": "https://example.com/img/headphonemax.png",
+    "description": "Over-ear, Cancelamento de Ruído Ativo",
+    "price": 1299.00,
+    "rating": 4.7,
+    "specifications": {
+      "Driver": "40mm",
+      "Battery": "30h",
+      "Connectivity": "Bluetooth 5.0",
+      "Weight": "290g",
+      "Noise Cancelling": "ANC"
+    }
+  }
+]
